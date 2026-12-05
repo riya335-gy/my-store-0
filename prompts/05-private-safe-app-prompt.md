@@ -1,5 +1,0 @@
-# PROMPT 5 - Private Safe app brief
-
-Build a premium Private Safe for Webdroid: PIN + biometric unlock, encrypted photo/video/document vault, custom folders, AES-256 encryption, auto-lock, secure import/export, encrypted backup and restore, optional decoy vault, failed-attempt alerts, secure preview, recently deleted, dark/light themes, privacy dashboard, fully offline, no uploads.
-
-Security rules: derive keys with PBKDF2-SHA256 (>= 300k iterations) or stronger; AES-256-GCM with a fresh random IV per chunk and authenticated chunk order; never store the PIN; wrap the vault key with the PIN-derived key; use the Android Keystore for device-bound protection and for biometric unlock (BiometricPrompt + CryptoObject); encrypt file names and folder structure; lock and wipe keys from memory on background/idle; FLAG_SECURE; rate-limit PIN attempts. Be honest: plaintext copies created during import/export live briefly in app storage and are deleted afterwards, but flash storage cannot be securely shredded.
