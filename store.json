@@ -73,7 +73,7 @@
       "description": "Open the Microsoft Edge website.",
       "icon": "apps/edge/icon.png",
       "path": "apps/edge"
-    }
+    },
     {
       "id": "google-browser",
       "name": "Google",
