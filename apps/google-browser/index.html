@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101418">
+  <title>Google</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="google-g">G</span>
+      <span>Google</span>
+    </div>
+    <button id="themeBtn" class="icon-btn" aria-label="Change theme">
+      ◐
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="google-logo" aria-label="Google">Google</div>
+      <p class="subtitle">Search the world's information</p>
+
+      <form id="searchForm" class="search-box">
+        <span class="search-icon">⌕</span>
+        <input
+          id="searchInput"
+          type="search"
+          maxlength="300"
+          placeholder="Search Google..."
+          autocomplete="off"
+          aria-label="Search Google"
+          required
+        >
+        <button type="submit" aria-label="Search">➜</button>
+      </form>
+
+      <p class="hint">Search results open in your external browser.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Quick access</h2>
+      </div>
+
+      <div class="shortcuts">
+        <button class="shortcut" data-url="https://www.google.com/imghp">
+          <span class="shortcut-icon images">▧</span>
+          <span>Images</span>
+        </button>
+
+        <button class="shortcut" data-url="https://www.youtube.com">
+          <span class="shortcut-icon youtube">▶</span>
+          <span>YouTube</span>
+        </button>
+
+        <button class="shortcut" data-url="https://mail.google.com">
+          <span class="shortcut-icon gmail">✉</span>
+          <span>Gmail</span>
+        </button>
+
+        <button class="shortcut" data-url="https://maps.google.com">
+          <span class="shortcut-icon maps">⌖</span>
+          <span>Maps</span>
+        </button>
+
+        <button class="shortcut" data-url="https://news.google.com">
+          <span class="shortcut-icon news">▤</span>
+          <span>News</span>
+        </button>
+
+        <button class="shortcut" data-url="https://translate.google.com">
+          <span class="shortcut-icon translate">文</span>
+          <span>Translate</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section history-section">
+      <div class="section-heading">
+        <h2>Recent searches</h2>
+        <button id="clearHistory" class="text-btn">Clear</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+      <p id="emptyHistory" class="empty-state">
+        Your recent searches will appear here.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Google Search Launcher</p>
+    <p>Search responsibly. Your history stays on this device.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+
+{
+  "schema": 1,
+  "id": "google-browser",
+  "name": "Google",
+  "version": "1.0.0",
+  "description": "A lightweight Google Search launcher with shortcuts and saved search history.",
+  "author": "you",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "permissions": [
+    "openUrl",
+    "storage",
+    "toast"
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "icon.png"
+  ],
+  "statusBar": {
+    "background": "#101418",
+    "color": "#ffffff"
+  }
+}
