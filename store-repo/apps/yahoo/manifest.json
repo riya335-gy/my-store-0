@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yahoo",
+  "name": "Yahoo",
+  "version": "1.0.0",
+  "description": "Open Yahoo and search the web. Website shortcut.",
+  "author": "Webdroid",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "permissions": [
+    "openUrl"
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "icon.png"
+  ],
+  "statusBar": {
+    "background": "#1A0B33",
+    "color": "#ffffff"
+  }
+}
