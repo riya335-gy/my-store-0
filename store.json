@@ -6,7 +6,7 @@
       "id": "youtube",
       "name": "YouTube",
       "version": "1.0.0",
-      "description": "Watch videos on YouTube. Website shortcut.",
+      "description": "Watch videos on YouTube.",
       "icon": "apps/youtube/icon.png",
       "path": "apps/youtube"
     },
@@ -14,7 +14,7 @@
       "id": "spotify",
       "name": "Spotify",
       "version": "1.0.0",
-      "description": "Open the Spotify web player. Website shortcut.",
+      "description": "Open the Spotify web player.",
       "icon": "apps/spotify/icon.png",
       "path": "apps/spotify"
     },
@@ -22,7 +22,7 @@
       "id": "instagram",
       "name": "Instagram",
       "version": "1.0.0",
-      "description": "Open Instagram on the web. Website shortcut.",
+      "description": "Open Instagram on the web.",
       "icon": "apps/instagram/icon.png",
       "path": "apps/instagram"
     },
@@ -30,7 +30,7 @@
       "id": "github",
       "name": "GitHub",
       "version": "1.0.0",
-      "description": "Open GitHub and search repositories. Website shortcut.",
+      "description": "Open GitHub and search repositories.",
       "icon": "apps/github/icon.png",
       "path": "apps/github"
     },
@@ -38,7 +38,7 @@
       "id": "gitlab",
       "name": "GitLab",
       "version": "1.0.0",
-      "description": "Open GitLab and search projects. Website shortcut.",
+      "description": "Open GitLab and search projects.",
       "icon": "apps/gitlab/icon.png",
       "path": "apps/gitlab"
     },
@@ -46,7 +46,7 @@
       "id": "yahoo",
       "name": "Yahoo",
       "version": "1.0.0",
-      "description": "Open Yahoo and search the web. Website shortcut.",
+      "description": "Open Yahoo and search the web.",
       "icon": "apps/yahoo/icon.png",
       "path": "apps/yahoo"
     },
@@ -54,7 +54,7 @@
       "id": "duckduckgo",
       "name": "DuckDuckGo",
       "version": "1.0.0",
-      "description": "Private web search with DuckDuckGo. Website shortcut.",
+      "description": "Private web search with Duckduckgo.",
       "icon": "apps/duckduckgo/icon.png",
       "path": "apps/duckduckgo"
     },
@@ -62,7 +62,7 @@
       "id": "vercel",
       "name": "Vercel",
       "version": "1.0.0",
-      "description": "Open the Vercel website. Website shortcut.",
+      "description": "Open the Vercel website.",
       "icon": "apps/vercel/icon.png",
       "path": "apps/vercel"
     },
@@ -70,9 +70,17 @@
       "id": "edge",
       "name": "Microsoft Edge",
       "version": "1.0.0",
-      "description": "Open the Microsoft Edge website. Website shortcut.",
+      "description": "Open the Microsoft Edge website.",
       "icon": "apps/edge/icon.png",
       "path": "apps/edge"
+    }
+    {
+      "id": "google-browser",
+      "name": "Google",
+      "version": "1.0.0",
+      "description": "A lightweight Google Search launcher with saved search history.",
+      "icon": "apps/google-browser/icon.png",
+      "path": "apps/google-browser"
     }
   ]
 }
